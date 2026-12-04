@@ -18,7 +18,15 @@ The two pushbuttons connect to the ATmega32U4 microcontroller. Its 16 MHz crysta
 
 On the original layout, KiCad flags an open connection between pin 3 of programming header J1 and pin 9 of microcontroller U3. This signal, SCK, carries clock pulses from the programmer so the controller knows when to sample the programming data.
 
-A [follow-up layout revision](https://github.com/kbadr02/atmega32u4-kitchen-timer-pcb/tree/sck-routing-review) connects those pins with copper on both sides of the board and a plated through-hole called a via. KiCad reports 19 unconnected items on the original layout and 18 on the revision. Both checks report 40 design-rule violations and zero schematic parity issues. The original schematic electrical check reports 71 findings. The historical manufacturing exports correspond to the earlier work.
+This branch contains the follow-up routing revision. Follow SCK from J1 pin 3 along the back copper layer to a via at (54.90 mm, 58.70 mm), then along the front layer to U3 pin 9. The trace is 0.25 mm wide. The ground copper was refilled after routing.
+
+| KiCad 9.0.1 layout check | [Original layout](https://github.com/kbadr02/atmega32u4-kitchen-timer-pcb/blob/8123a49dd8abfe7ce0b08243430385dfb2c37af2/hardware/kitchen-timer.kicad_pcb) | This revision |
+| --- | ---: | ---: |
+| Unconnected items | 19 | 18 |
+| Design-rule violations | 40 | 40 |
+| Schematic parity issues | 0 | 0 |
+
+The SCK open is resolved in the layout. The manufacturing exports and rendering on this branch show the original design work. The other open connections still require review before fabrication.
 
 To repeat the checks, install KiCad 9 with its standard libraries. From the repository root run the following commands. The reported results above use KiCad 9.0.1.
 

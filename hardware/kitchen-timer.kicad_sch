@@ -3871,7 +3871,7 @@
     )
     (pin "1" (uuid aab7d03a-180a-4828-8f7c-930d9eac3152))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR014") (unit 1)
         )
@@ -3911,7 +3911,7 @@
     (pin "8" (uuid 807d56b0-c787-4f66-a0e7-281cf2c0a0f5))
     (pin "9" (uuid aaa1d4ec-2134-4b8b-a235-1b681d9ae521))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "U2") (unit 1)
         )
@@ -3937,7 +3937,7 @@
     (pin "1" (uuid ab6ff882-128c-446b-b748-44eaf67815c7))
     (pin "2" (uuid 0e639621-f4aa-4479-b2d1-0bbe98ee7da7))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "C5") (unit 1)
         )
@@ -3962,7 +3962,7 @@
     )
     (pin "1" (uuid 46d0eacc-2c4c-4c2d-8e0c-0bea520592e5))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR023") (unit 1)
         )
@@ -3988,7 +3988,7 @@
     (pin "1" (uuid 20f2e2f1-aca5-4089-b91b-b7c2079698e1))
     (pin "2" (uuid 27584957-3291-4e28-96a8-a72d734f8851))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "R14") (unit 1)
         )
@@ -4014,7 +4014,7 @@
     (pin "1" (uuid d3759287-ec2c-4d31-b985-8ffe314fadcc))
     (pin "2" (uuid 22773a6a-f70b-4f00-b057-34aeab7398fc))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "D1") (unit 1)
         )
@@ -4039,7 +4039,7 @@
     )
     (pin "1" (uuid cfb27942-a496-4b95-80fc-5971e6704738))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR03") (unit 1)
         )
@@ -4064,7 +4064,7 @@
     )
     (pin "1" (uuid 775945f4-3f39-4a0e-92dc-a5756328cda8))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR05") (unit 1)
         )
@@ -4090,7 +4090,7 @@
     (pin "1" (uuid d33632bf-9d55-45a2-834c-3d5aacbb2adb))
     (pin "2" (uuid 30573def-3be4-44c8-b60a-7fbf58066c8a))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "C1") (unit 1)
         )
@@ -4115,7 +4115,7 @@
     )
     (pin "1" (uuid bd088f7f-a54c-494f-8df8-9622ee3bd6ac))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR025") (unit 1)
         )
@@ -4140,7 +4140,7 @@
     )
     (pin "1" (uuid 08432d7a-57dc-4f06-809c-4ac9225b14fc))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR044") (unit 1)
         )
@@ -4166,7 +4166,7 @@
     (pin "1" (uuid 768021bc-86f8-4c8b-ac3e-bd0d629b378e))
     (pin "2" (uuid 9b65b148-88a5-4cd7-b89b-e568f7c4267b))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "C4") (unit 1)
         )
@@ -4191,7 +4191,7 @@
     )
     (pin "1" (uuid 15f75e9e-210a-4914-be8b-8a25db77c550))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR039") (unit 1)
         )
@@ -4219,7 +4219,7 @@
     (pin "3" (uuid b056d7f8-40bb-453b-a571-cabfdf9fddb4))
     (pin "4" (uuid 1ed0bb8a-9696-4c4f-84a0-34deea41308d))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "Y1") (unit 1)
         )
@@ -4245,7 +4245,7 @@
     (pin "1" (uuid f62744f1-d7fd-4bf4-877e-493998c9abae))
     (pin "2" (uuid 63f49b6b-8f6a-4337-8427-89c9398d6e89))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "R16") (unit 1)
         )
@@ -4271,7 +4271,7 @@
     (pin "1" (uuid 03d9111c-8d69-435c-a3df-2c0b0c45f8d6))
     (pin "2" (uuid 5f9fd955-d015-4296-a058-8c7d20039d00))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "C9") (unit 1)
         )
@@ -4309,7 +4309,7 @@
     (pin "1" (uuid 0bf15e17-06f2-436d-9558-c13a2412bf87))
     (pin "3" (uuid 76da312a-d776-4dbc-839d-247855b3852b))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "S3") (unit 1)
         )
@@ -4361,7 +4361,7 @@
     (pin "C1" (uuid ea277767-d153-4735-873a-373e4cadd297))
     (pin "D1" (uuid b6c6f46e-566e-43f0-b82b-4e0d3d70f2f3))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "S2") (unit 1)
         )
@@ -4387,7 +4387,7 @@
     (pin "1" (uuid c65627c1-8448-4bc4-8250-645bc57312b5))
     (pin "2" (uuid bdc160bc-dd2d-41ba-8ee4-239403ee977c))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "R15") (unit 1)
         )
@@ -4413,7 +4413,7 @@
     (pin "1" (uuid 0a47a0c0-51cc-4f4c-8deb-a7812132c411))
     (pin "2" (uuid 2adc57c7-337b-4e0c-8cfb-883cfd3b51d9))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "C10") (unit 1)
         )
@@ -4438,7 +4438,7 @@
     )
     (pin "1" (uuid f746c9a6-24c1-478f-a728-f6026fdde6fa))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR043") (unit 1)
         )
@@ -4463,7 +4463,7 @@
     )
     (pin "1" (uuid 13ed7887-890a-4287-aad4-4c662c8c3a3c))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR026") (unit 1)
         )
@@ -4488,7 +4488,7 @@
     )
     (pin "1" (uuid 160cebce-eb7c-49b7-9623-d238e5446675))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR01") (unit 1)
         )
@@ -4513,7 +4513,7 @@
     )
     (pin "1" (uuid f8bf9c19-b334-4246-a621-0a7d9b6e0787))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#FLG02") (unit 1)
         )
@@ -4539,7 +4539,7 @@
     (pin "1" (uuid 9bafd0d7-1145-4ec9-8bc9-6643878fdc19))
     (pin "2" (uuid 880144e3-2d5b-452c-8420-b65752f9918c))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "C7") (unit 1)
         )
@@ -4564,7 +4564,7 @@
     )
     (pin "1" (uuid 4c64b168-1f7f-42b0-a37f-c7d488e2ebad))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR02") (unit 1)
         )
@@ -4589,7 +4589,7 @@
     )
     (pin "1" (uuid 88d67139-91d6-4691-9629-ec899bbff820))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR021") (unit 1)
         )
@@ -4615,7 +4615,7 @@
     (pin "1" (uuid 7a6447f8-bcd0-4f6d-89de-8a1f3c06e434))
     (pin "2" (uuid 87c3f3be-0002-4445-834b-cf2b1eb757c1))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "R8") (unit 1)
         )
@@ -4640,7 +4640,7 @@
     )
     (pin "1" (uuid 06e86a22-6db6-4b15-aef1-afce4dcd3d51))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR07") (unit 1)
         )
@@ -4666,7 +4666,7 @@
     (pin "1" (uuid 9fe7a512-4db2-462b-890b-51f95e065b3b))
     (pin "2" (uuid 91574a70-a71a-41ee-8cce-66e5d5da3463))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "F1") (unit 1)
         )
@@ -4696,7 +4696,7 @@
     (pin "5" (uuid cf644cb4-d2cd-41ee-99d1-89aa172e733f))
     (pin "6" (uuid a4cc2250-7d3f-447d-b51e-4c22f6455ac9))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "J2") (unit 1)
         )
@@ -4722,7 +4722,7 @@
     (pin "1" (uuid ba402b7e-95f3-416f-a386-7fd1b254e183))
     (pin "2" (uuid 2c96df62-a754-4153-af41-fd6399018283))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "R1") (unit 1)
         )
@@ -4748,7 +4748,7 @@
     (pin "1" (uuid 8f17c05f-3139-4fa1-9f91-d6365523e5ed))
     (pin "2" (uuid dfc0d973-871b-4548-b50a-611a76ef2c03))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "R2") (unit 1)
         )
@@ -4773,7 +4773,7 @@
     )
     (pin "1" (uuid e13f523c-d968-4d92-a3c3-a9d5653e298e))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR018") (unit 1)
         )
@@ -4799,7 +4799,7 @@
     (pin "1" (uuid 40e54027-51e4-44a6-a966-db8d4da2cdd3))
     (pin "2" (uuid 3136736b-b46a-475f-ad76-a2049674d78b))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "R7") (unit 1)
         )
@@ -4824,7 +4824,7 @@
     )
     (pin "1" (uuid c382fb69-343f-4263-a4d5-05c665c01dc9))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR030") (unit 1)
         )
@@ -4850,7 +4850,7 @@
     (pin "1" (uuid f11d7273-e8e8-4165-8685-26f37c46e9d2))
     (pin "2" (uuid 9de2e0b6-65db-45e8-b934-2b55c7da66bd))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "D2") (unit 1)
         )
@@ -4875,7 +4875,7 @@
     )
     (pin "1" (uuid f6eb58f4-0321-4f14-91c5-ad526a3b11fd))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR034") (unit 1)
         )
@@ -4900,7 +4900,7 @@
     )
     (pin "1" (uuid f4b09412-96fe-4981-97b0-7884541deaee))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#FLG03") (unit 1)
         )
@@ -4926,7 +4926,7 @@
     (pin "1" (uuid 05ac015c-e00d-4928-b90d-f18720d17bff))
     (pin "2" (uuid 45a3cb2a-4ea3-4cba-bbea-bf149abf4883))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "R10") (unit 1)
         )
@@ -4952,7 +4952,7 @@
     (pin "1" (uuid 59186b3d-a77e-4c63-ae63-2fbb1f8a4a4e))
     (pin "2" (uuid 5d9c4481-9634-46c8-86b3-ef90f90f8e3e))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "C3") (unit 1)
         )
@@ -4981,7 +4981,7 @@
     (pin "4" (uuid 5d4fd29f-08ef-4768-843a-3738cbc7cbcd))
     (pin "5" (uuid 627f0695-043b-41b8-9b6b-b9a9a28f3d3d))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "U5") (unit 1)
         )
@@ -5007,7 +5007,7 @@
     (pin "1" (uuid e061ab2f-f509-4366-b773-11aed4b85f76))
     (pin "2" (uuid 667b71d3-2f36-4e41-be7b-f08ed24827af))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "C15") (unit 1)
         )
@@ -5032,7 +5032,7 @@
     )
     (pin "1" (uuid e004281e-8de5-46a5-aead-a846ee8c07fa))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR042") (unit 1)
         )
@@ -5057,7 +5057,7 @@
     )
     (pin "1" (uuid 55864cc3-1215-4b46-810c-ecd28684ebbd))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR033") (unit 1)
         )
@@ -5082,7 +5082,7 @@
     )
     (pin "1" (uuid 3d5c8169-7422-46df-959f-b7a82c24627e))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#FLG04") (unit 1)
         )
@@ -5108,7 +5108,7 @@
     (pin "1" (uuid a7cba6dc-1e55-4cfa-b313-4225ed76ac4c))
     (pin "2" (uuid a0e4a9d3-3bc6-46f2-9d92-787f7ecf3034))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "R3") (unit 1)
         )
@@ -5133,7 +5133,7 @@
     )
     (pin "1" (uuid db73688b-0c1a-4585-b61a-dae74db6d2ba))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR015") (unit 1)
         )
@@ -5158,7 +5158,7 @@
     )
     (pin "1" (uuid 558321d0-0229-4185-bcfb-044656cf4d34))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR011") (unit 1)
         )
@@ -5183,7 +5183,7 @@
     )
     (pin "1" (uuid d3d20f9c-bfa9-401a-a554-7cff76954d46))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR029") (unit 1)
         )
@@ -5208,7 +5208,7 @@
     )
     (pin "1" (uuid 7b86ddf2-900c-499c-a1e4-fc2550784d83))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR022") (unit 1)
         )
@@ -5234,7 +5234,7 @@
     (pin "1" (uuid 19040663-0f1d-4f5e-bac8-3a1ab52e5599))
     (pin "2" (uuid bc734494-031f-49cb-852e-0575bc05ecd7))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "R5") (unit 1)
         )
@@ -5260,7 +5260,7 @@
     (pin "1" (uuid f942d625-da95-4e3d-8ac2-77e390e8bea4))
     (pin "2" (uuid b16c3da3-5f6b-41e2-aa96-d1c3886d619d))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "R17") (unit 1)
         )
@@ -5285,7 +5285,7 @@
     )
     (pin "1" (uuid 67b64dfe-f504-4ae4-b5d0-296e0c8d7b86))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR09") (unit 1)
         )
@@ -5310,7 +5310,7 @@
     )
     (pin "1" (uuid e612116a-af34-4836-903b-e92f9f46c559))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR040") (unit 1)
         )
@@ -5336,7 +5336,7 @@
     (pin "1" (uuid b5b6dd70-afb4-4923-937e-6cfd56c3fa81))
     (pin "2" (uuid 475903b4-aa27-45b2-886a-ae6691da6899))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "C14") (unit 1)
         )
@@ -5362,7 +5362,7 @@
     (pin "1" (uuid 6e71f417-cdf7-410d-87e8-de45ee7ae93d))
     (pin "2" (uuid cfd000ec-462c-4c1f-9462-8c922e1a5c9a))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "D3") (unit 1)
         )
@@ -5387,7 +5387,7 @@
     )
     (pin "1" (uuid fe8ea8f7-f926-473e-8e70-68041d560289))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR08") (unit 1)
         )
@@ -5419,7 +5419,7 @@
     (pin "7" (uuid 1e69fd1a-d4fb-4fff-8341-2818e5c43656))
     (pin "8" (uuid 4f2ca089-b51b-4c5b-a2b6-6cd6ff443711))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "J3") (unit 1)
         )
@@ -5444,7 +5444,7 @@
     )
     (pin "1" (uuid c061d231-3885-4680-8182-0c573a30dfff))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR031") (unit 1)
         )
@@ -5469,7 +5469,7 @@
     )
     (pin "1" (uuid f4aa9160-27e7-45db-a6bb-f30830d0c456))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR024") (unit 1)
         )
@@ -5494,7 +5494,7 @@
     )
     (pin "1" (uuid 36571c0d-84f3-47a4-bdbe-d8416f931eb0))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR017") (unit 1)
         )
@@ -5530,7 +5530,7 @@
     (pin "8" (uuid e9c149c8-4b40-4d5b-b00d-9f482510fabb))
     (pin "9" (uuid f4f573d3-15cd-4b73-813d-683d606720aa))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "U1") (unit 1)
         )
@@ -5556,7 +5556,7 @@
     (pin "1" (uuid f4960b38-0307-4a35-a926-25e3c2964c24))
     (pin "2" (uuid 3117fb13-2afe-44b1-9d4c-e6e96747a761))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "C11") (unit 1)
         )
@@ -5586,7 +5586,7 @@
     (pin "5" (uuid 6ff89d6c-41c2-4413-8d5a-d4ecf25098a6))
     (pin "6" (uuid d9657594-7cab-4dfb-ac0f-60c731acd965))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "J1") (unit 1)
         )
@@ -5612,7 +5612,7 @@
     (pin "1" (uuid 1cedf1c6-b139-4294-96d7-db2933e58ef7))
     (pin "2" (uuid 9ad1c1cf-8137-467e-9b65-61ae0b978117))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "C8") (unit 1)
         )
@@ -5638,7 +5638,7 @@
     (pin "1" (uuid 77a94221-0808-417f-a885-470fc3e41fd4))
     (pin "2" (uuid 5ce4bfd6-febb-422d-a830-179bbacfc5b7))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "C12") (unit 1)
         )
@@ -5663,7 +5663,7 @@
     )
     (pin "1" (uuid 4ab16a24-94ca-430c-a935-ac901f44af82))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR032") (unit 1)
         )
@@ -5688,7 +5688,7 @@
     )
     (pin "1" (uuid 5231fb1a-28ef-4eeb-a0fc-f0a81ba6029e))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR041") (unit 1)
         )
@@ -5713,7 +5713,7 @@
     )
     (pin "1" (uuid 50d45857-67cc-45b8-96bd-7ef4ba5d45c9))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR020") (unit 1)
         )
@@ -5739,7 +5739,7 @@
     (pin "1" (uuid 286d6e3f-2983-472e-b5ac-abe2abf3f2b1))
     (pin "2" (uuid ee8c1621-fae4-4b7c-b465-67c8f39784b7))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "R11") (unit 1)
         )
@@ -5765,7 +5765,7 @@
     (pin "1" (uuid 9f304983-7795-4e3f-bad1-150590a78dd9))
     (pin "2" (uuid 0067e9d2-34f8-47dd-9b31-eefed1da6faf))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "R4") (unit 1)
         )
@@ -5790,7 +5790,7 @@
     )
     (pin "1" (uuid f8792809-e20b-4a67-8b59-03dabfdc9ab7))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR045") (unit 1)
         )
@@ -5816,7 +5816,7 @@
     (pin "1" (uuid 225e34d0-0b1e-4b85-a7aa-5236e947ca7e))
     (pin "2" (uuid d26b4155-b6d7-47eb-84ac-cc65bc61ae72))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "C6") (unit 1)
         )
@@ -5841,7 +5841,7 @@
     )
     (pin "1" (uuid ec615329-0f67-461d-beed-682b013fc00a))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR035") (unit 1)
         )
@@ -5867,7 +5867,7 @@
     (pin "1" (uuid df1d2b80-40a6-4cf1-81ef-04e4768852a0))
     (pin "2" (uuid fefd2237-c728-4394-aa4c-01cdd5fd5b2f))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "R6") (unit 1)
         )
@@ -5892,7 +5892,7 @@
     )
     (pin "1" (uuid ed5dfec4-9d7d-4b81-a0c9-b22d2bb12984))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR016") (unit 1)
         )
@@ -5917,7 +5917,7 @@
     )
     (pin "1" (uuid 72e364b9-350f-4004-9417-5ac269cb47d6))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR027") (unit 1)
         )
@@ -5942,7 +5942,7 @@
     )
     (pin "1" (uuid ae26ff17-25f0-4b12-9a26-5f622c061e80))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR04") (unit 1)
         )
@@ -5967,7 +5967,7 @@
     )
     (pin "1" (uuid 6163aab3-f1f3-46ab-b03a-6473ac60a244))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR06") (unit 1)
         )
@@ -5992,7 +5992,7 @@
     )
     (pin "1" (uuid 5251791d-420e-442f-b7ec-910650641087))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR028") (unit 1)
         )
@@ -6018,7 +6018,7 @@
     (pin "1" (uuid 882eb74a-7841-401e-bf49-eefe730584a3))
     (pin "2" (uuid 44610064-06e5-49f0-a5a0-aa06250cf2ab))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "C2") (unit 1)
         )
@@ -6044,7 +6044,7 @@
     (pin "1" (uuid 58217d45-3b60-4012-ab2f-34740fd4f866))
     (pin "2" (uuid 5236c53b-b1c8-4594-b1e0-9c3214806cbb))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "C13") (unit 1)
         )
@@ -6074,7 +6074,7 @@
     (pin "5" (uuid ee5b34cd-ef88-4309-be10-fca43de6ec0d))
     (pin "6" (uuid 27f7b23f-e365-42ee-b772-6f2341c626e6))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "U4") (unit 1)
         )
@@ -6126,7 +6126,7 @@
     (pin "C1" (uuid 2b5aa9a9-2330-4b9f-bfb9-8d2e55ff2b40))
     (pin "D1" (uuid 8bcb705b-4a87-45fa-a271-d1c63069fef8))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "S1") (unit 1)
         )
@@ -6152,7 +6152,7 @@
     (pin "1" (uuid e7f910aa-b957-43d3-a74e-34ad7e8548a5))
     (pin "2" (uuid c6fedbc1-5b7a-4cb9-966d-c655e4481334))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "R9") (unit 1)
         )
@@ -6178,7 +6178,7 @@
     (pin "1" (uuid fb7b08e8-8d1e-419c-8926-a739b003c650))
     (pin "2" (uuid fc281c3f-4a3e-4009-b61b-c252242ea8a6))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "LS1") (unit 1)
         )
@@ -6204,7 +6204,7 @@
     (pin "1" (uuid 2d04da09-81ef-4246-b595-621fbeddeae2))
     (pin "2" (uuid 82d326bf-9fd7-4726-83a1-9b0ebe71fcaa))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "R13") (unit 1)
         )
@@ -6229,7 +6229,7 @@
     )
     (pin "1" (uuid 463b92e0-c257-405e-aef3-b064a226f31e))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR013") (unit 1)
         )
@@ -6254,7 +6254,7 @@
     )
     (pin "1" (uuid e7b6d85e-5541-4ac0-947e-7b03ce7a3213))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR010") (unit 1)
         )
@@ -6279,7 +6279,7 @@
     )
     (pin "1" (uuid cb94218d-7a7e-419e-9a02-0d82992f4e45))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR036") (unit 1)
         )
@@ -6304,7 +6304,7 @@
     )
     (pin "1" (uuid 2b0bda32-fc88-46b7-b60f-846f9fc96b82))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR019") (unit 1)
         )
@@ -6329,7 +6329,7 @@
     )
     (pin "1" (uuid 1c58440e-dd2d-4817-a30b-2d65eecf1430))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR038") (unit 1)
         )
@@ -6354,7 +6354,7 @@
     )
     (pin "1" (uuid 1f3a09ab-5ebd-4dd4-9f8d-6190f87f4b19))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR037") (unit 1)
         )
@@ -6422,7 +6422,7 @@
     (pin "8" (uuid 6424bbbc-5115-4418-8a20-de5d5960f3dd))
     (pin "9" (uuid 61d338e0-971f-4944-9bec-e02f078cc5c0))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "U3") (unit 1)
         )
@@ -6448,7 +6448,7 @@
     (pin "1" (uuid 02220d74-730a-421a-8c0d-3967be66f55c))
     (pin "2" (uuid 2bf47f3d-0266-4c56-ba66-c694c30c5f86))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "R12") (unit 1)
         )
@@ -6473,7 +6473,7 @@
     )
     (pin "1" (uuid 53bb0c16-2482-4531-9fd3-35ccf2365e9d))
     (instances
-      (project "Phase_B_ATMEGA_v3"
+      (project "kitchen-timer"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR012") (unit 1)
         )
